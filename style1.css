@@ -1,0 +1,82 @@
+    body {
+        margin: 0;
+    background-image: url('фон5.jpg');
+    background-size: cover; 
+   } 
+ nav ul {
+            list-style-type: none; 
+            padding: 0; 
+            margin: 0; 
+            display: flex; 
+        }
+nav ul li {
+            font-size: 50px;
+            margin-right: 100px;}
+nav ul li a {
+            text-decoration: none; 
+            color:#f0f0f0;}
+nav ul li a:hover {
+            text-decoration: underline; /* Подчеркивание при наведении */
+        }  
+header {
+    height: 70px;
+    background-color: #f0f0f0;
+    background-image: url('шапка 1.png'); /* Замените на путь к вашему изображению */
+    background-size: cover; /* Подгоняет изображение под размер экрана */
+    background-repeat: no-repeat; /* Избежать повторения изображения */
+    background-position: center; /* Центрирование изображения */
+background-size: 100% 150%
+}    
+footer {
+    height: 50px;
+    background-color: #f0f0f0;
+    background-image: url('подвал.png'); /* Замените на путь к вашему изображению */
+    background-size: cover; /* Подгоняет изображение под размер экрана */
+    background-repeat: no-repeat; /* Избежать повторения изображения */
+    background-position: center; /* Центрирование изображения */
+    color: #f0f0f0;
+}   
+h1{color: black; /* Черный текст */
+            border: 2px solid white; /* Белая рамка */
+            padding: 10px; /* Внутренние отступы */
+            display: inline-block; /* Чтобы рамка обрамляла текст */
+        background-color: white; /* Белый фон */
+        border-radius: 10px;
+    }  
+.container {
+            display: flex;
+            max-width: 800px;
+            margin: auto;} 
+h2 {
+            color: #FFFFFF;
+        }
+
+p {
+            color:#000000;
+            line-height: 1.6;
+        }
+video {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+.video-section {
+                  flex: 0 0 auto; /* Устанавливаем фиксированную ширину для секции видео */
+            max-width: 400px; /* Максимальная ширина для видео */
+            margin-right: 20px; 
+        }
+.description {
+            flex: 1;
+            padding: 20px;
+            background-color: #f4f4f4;
+            border-radius: 8px;
+}
+.main {
+       max-width: 800px; /* Размер контейнера */
+    padding: 20px; /* Внутренние отступы */
+}
+.card-container {
+    text-align: left;
+    margin-bottom: 20px; /* Отступ между карточками */
+}
+ 

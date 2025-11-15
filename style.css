@@ -1,0 +1,71 @@
+   body {
+    background-image: url('фон3.jpg');
+    background-size: cover; 
+   } 
+    .about {
+        color: white; /* Устанавливаем белый цвет текста для всего раздела .about */
+    }
+         nav ul {
+            list-style-type: none; 
+            padding: 0; 
+            margin: 0; 
+            display: flex; 
+            background-position: center;
+            
+        }
+        nav ul li {
+            font-size: 50px;
+            margin-right: 100px;
+        }
+               nav ul li a {
+          text-decoration: none; 
+            color: #f0f0f0 ;
+          text-align: center;}
+          nav ul li a:hover {
+            text-decoration: underline; /* Подчеркивание при наведении */
+        }  
+header {
+    height: 200px;
+    background-color: #f0f0f0;
+    background-image: url('копия.jpg'); /* Замените на путь к вашему изображению */
+    background-size: cover; /* Подгоняет изображение под размер экрана */
+    background-repeat: no-repeat; /* Избежать повторения изображения */
+    background-position: center; /* Центрирование изображения */
+   }   
+   nav {
+    text-align: center; /* Центрируем текст в навигации */
+} 
+footer {
+    height: 50px;
+    background-color: #f0f0f0;
+    background-image: url('подвал.png'); /* Замените на путь к вашему изображению */
+    background-size: cover; /* Подгоняет изображение под размер экрана */
+    background-repeat: no-repeat; /* Избежать повторения изображения */
+    background-position: center; /* Центрирование изображения */
+   color: #f0f0f0;
+}
+  .card-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        } 
+.card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    width: 300px;
+    transition: transform 0.2s;
+}
+.card:hover {
+    transform: scale(1.05);
+}
+.card:hover {
+    transform: scale(1.05);}
+h1{color: black; /* Черный текст */
+            border: 2px solid white; /* Белая рамка */
+            padding: 10px; /* Внутренние отступы */
+            display: inline-block; /* Чтобы рамка обрамляла текст */
+        background-color: white; /* Белый фон */
+        border-radius: 10px;
+    }     
